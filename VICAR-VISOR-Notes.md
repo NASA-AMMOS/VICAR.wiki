@@ -1,5 +1,7 @@
 Notes on VICAR/VISOR:
+
 ----
+
 The following items apply to both Linux and Mac:
 
 * There is a limit to the size of the pathname used to invoke an executable.  If you run e.g. $R2LIB/gen then the expansion of $R2LIB plus the "/gen" has to be less than 76 characters.  Going longer than that by a couple characters results in a rather obscure message:
