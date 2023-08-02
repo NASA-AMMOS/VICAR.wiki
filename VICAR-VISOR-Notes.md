@@ -21,3 +21,19 @@ and then display that in xvd.
 * The marstie program will not invoke tp, which is the GUI tie point editor.  We believe this is a Mac security thing that should go away when we start signing the executables.
 
 * It appears that parallel-processing programs using OMP are not working in parallel mode.  They work, just on a single thread.  Unclear if this is generally true yet.
+
+----
+
+The installation guide says to do this to get around Mac SIP issues:
+
+# Work around SIP problems with VICAR
+if ($#SIP_DYLD_LIBRARY_PATH != 0) setenv DYLD_LIBRARY_PATH $SIP_DYLD_LIBRARY_PATH
+
+The syntax is incorrect.  It should be:
+
+# Work around SIP problems with VICAR
+if ($#SIP_DYLD_LIBRARY_PATH != 0) then
+   setenv DYLD_LIBRARY_PATH $SIP_DYLD_LIBRARY_PATH
+endif
+
+Putting it on one line causes the second $ to be dereferenced which doesn't work since it doesn't exist.
