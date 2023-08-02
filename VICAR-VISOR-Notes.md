@@ -26,8 +26,10 @@ and then display that in xvd.
 
 The installation guide says to do this to get around Mac SIP issues:
 
-`# Work around SIP problems with VICAR`
-`if ($#SIP_DYLD_LIBRARY_PATH != 0) setenv DYLD_LIBRARY_PATH $SIP_DYLD_LIBRARY_PATH`
+```
+# Work around SIP problems with VICAR
+if ($#SIP_DYLD_LIBRARY_PATH != 0) setenv DYLD_LIBRARY_PATH $SIP_DYLD_LIBRARY_PATH
+```
 
 The syntax is incorrect.  It should be:
 
