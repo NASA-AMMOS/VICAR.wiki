@@ -26,14 +26,14 @@ and then display that in xvd.
 
 The installation guide says to do this to get around Mac SIP issues:
 
-# Work around SIP problems with VICAR
-if ($#SIP_DYLD_LIBRARY_PATH != 0) setenv DYLD_LIBRARY_PATH $SIP_DYLD_LIBRARY_PATH
+`# Work around SIP problems with VICAR`
+`if ($#SIP_DYLD_LIBRARY_PATH != 0) setenv DYLD_LIBRARY_PATH $SIP_DYLD_LIBRARY_PATH`
 
 The syntax is incorrect.  It should be:
 
-# Work around SIP problems with VICAR
-if ($#SIP_DYLD_LIBRARY_PATH != 0) then
-   setenv DYLD_LIBRARY_PATH $SIP_DYLD_LIBRARY_PATH
-endif
+`# Work around SIP problems with VICAR`
+`if ($#SIP_DYLD_LIBRARY_PATH != 0) then`
+   `setenv DYLD_LIBRARY_PATH $SIP_DYLD_LIBRARY_PATH`
+`endif`
 
 Putting it on one line causes the second $ to be dereferenced which doesn't work since it doesn't exist.
